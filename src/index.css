@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #f8fafc;
+  color: #334155;
+  -webkit-font-smoothing: antialiased;
+  font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+.dark body {
+  background: #020617;
+  color: #e2e8f0;
+}
